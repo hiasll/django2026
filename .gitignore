@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Django
+*.log
+local_settings.py
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# VS Code / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Docker / build artifacts
+*.pid
+
+# DB (wenn du Postgres nutzt, brauchst du sqlite nicht)
+db.sqlite3
+
+# Virtualenv (falls du doch lokal eins hast)
+.venv/
+venv/
